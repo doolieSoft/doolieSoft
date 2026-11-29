@@ -20,7 +20,7 @@ Site de révision gratuit pour les élèves du **primaire et du début du second
 - 🔤 **Conjugaison** : tableaux et exercices sur tous les verbes.
 - 📱 Installable sur téléphone et tablette (PWA).
 
-Gratuit, sans publicité, sous licence libre AGPL-3.0.
+Gratuit et sans publicité.
 
 <p>
   <a href="https://jerevise.be"><img src="https://img.shields.io/badge/Essayer-jerevise.be-f97316?style=for-the-badge" alt="Essayer jerevise.be"></a>
