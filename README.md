@@ -20,11 +20,9 @@ Site de révision gratuit pour les élèves du **primaire et du début du second
 - 🔤 **Conjugaison** : tableaux et exercices sur tous les verbes.
 - 📱 Installable sur téléphone et tablette (PWA).
 
-Gratuit et sans publicité.
+Sans publicité. Le compte famille, les épreuves et la conjugaison sont gratuits. La création de leçons par l'IA fonctionne avec des crédits IA : un crédit de bienvenue est offert, puis les crédits sont payants, sans abonnement.
 
 <p>
-  <a href="https://jerevise.be"><img src="https://img.shields.io/badge/Essayer-jerevise.be-f97316?style=for-the-badge" alt="Essayer jerevise.be"></a>
-  <a href="https://ko-fi.com/dooliesoft"><img src="https://img.shields.io/badge/Soutenir-Ko--fi-1e293b?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Soutenir sur Ko-fi"></a>
-</p>
+  <a href="https://jerevise.be"><img src="https://img.shields.io/badge/Essayer-jerevise.be-f97316?style=for-the-badge" alt="Essayer jerevise.be"></a></p>
 
 **Technologies** : Python · Django · PostgreSQL · API Claude (Anthropic) · nginx
